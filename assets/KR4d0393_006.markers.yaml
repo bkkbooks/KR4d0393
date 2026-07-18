@@ -176,6 +176,7 @@ markers:
       ', id: KR4d0393_krp_006-bkkkrnewl37}
   - {type: line-break, offset: 606, content: '', id: KR4d0393_WYG_006-3a02}
   - {type: punctuation, offset: 614, content: (, id: KR4d0393_krp_006-bkkpn1}
+  - {type: voice, offset: 614, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 616, content: /, id: KR4d0393_krp_006-bkkpn2}
   - {type: punctuation, offset: 618, content: ), id: KR4d0393_krp_006-bkkpn3}
   - {type: 'kr:newline', offset: 627, content: '
@@ -183,9 +184,11 @@ markers:
       ', id: KR4d0393_krp_006-bkkkrnewl38}
   - {type: line-break, offset: 627, content: '', id: KR4d0393_WYG_006-3a03}
   - {type: punctuation, offset: 627, content: (, id: KR4d0393_krp_006-bkkpn4}
+  - {type: voice, offset: 627, length: 7, name: note, id: n2}
   - {type: punctuation, offset: 631, content: /, id: KR4d0393_krp_006-bkkpn5}
   - {type: punctuation, offset: 634, content: ), id: KR4d0393_krp_006-bkkpn6}
   - {type: punctuation, offset: 644, content: (, id: KR4d0393_krp_006-bkkpn7}
+  - {type: voice, offset: 644, length: 4, name: note, id: n3}
   - {type: punctuation, offset: 646, content: /, id: KR4d0393_krp_006-bkkpn8}
   - {type: punctuation, offset: 648, content: ), id: KR4d0393_krp_006-bkkpn9}
   - {type: 'kr:newline', offset: 651, content: '
@@ -193,6 +196,7 @@ markers:
       ', id: KR4d0393_krp_006-bkkkrnewl39}
   - {type: line-break, offset: 651, content: '', id: KR4d0393_WYG_006-3a04}
   - {type: punctuation, offset: 657, content: (, id: KR4d0393_krp_006-bkkpn10}
+  - {type: voice, offset: 657, length: 8, name: note, id: n4}
   - {type: punctuation, offset: 661, content: /, id: KR4d0393_krp_006-bkkpn11}
   - {type: punctuation, offset: 665, content: ), id: KR4d0393_krp_006-bkkpn12}
   - {type: substitution, offset: 666, original: 說, replacement: 説, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19811}}
@@ -673,4 +677,4 @@ markers:
 
       ', id: KR4d0393_krp_006-bkkkrnewl143}
   back: []
-hash: sha256:0d2163f0d821541f28d2a59d1bab4d7414124e45e5a4a81a5c1f1b36a733af8e
+hash: sha256:f3221f0244e1caef38d4cd3b65969d0d520fa24966442f634c204aeadc1198b6
